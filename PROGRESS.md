@@ -1,5 +1,11 @@
 # Progress Log
 
+## Day 8 - OSI and TCP/IP models
+- Learned: the 7 OSI layers, encapsulation, the TCP/IP model and typical attacks per layer.
+- Practiced: mapped Linux commands to layers and traced a web visit through the layers.
+- Note added: [osi-model.md](networking/osi-model.md)
+- Next: IP addressing, subnets, TCP vs UDP.
+
 ## Day 7 - Review: Linux cheat sheet
 - Learned: consolidated the week's Linux commands into one reference.
 - Practiced: re-ran commands from memory and fixed formatting in my notes.
